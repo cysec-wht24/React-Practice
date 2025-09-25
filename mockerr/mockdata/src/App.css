@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  color: #fff;
+  font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
+  background-image: linear-gradient(to bottom, #020917, #101725);
+}
+
+/* Center content vertically and horizontally */
+.content {
+  display: flex;
+  min-height: 100vh;
+  line-height: 1.4;
+  text-align: center;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.content h1 {
+  font-size: 3.6rem;
+  font-weight: 700;
+  margin: 0;
+  color: #fff;
+}
+
+/* Container for input and button */
+.input-section {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Style for input box */
+.input-section input {
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  width: 250px;
+  background: #1e2330;
+  color: #fff;
+  text-align: center;
+}
+
+.input-section input::placeholder {
+  color: #888;
+}
+
+/* Style for button */
+.input-section button {
+  padding: 0.6rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.input-section button:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+/* List styling */
+.data-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap; /* Allow items to move to the next row */
+  gap: 0.8rem;
+  justify-content: center; /* Center items horizontally */
+  max-width: 90%; /* Keep it responsive */
+}
+
+.data-list li {
+  font-size: 1.2rem;
+  padding: 0.6rem 1.2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 6px;
+  transition: background 0.3s ease;
+  min-width: 100px; /* Give each box a nice consistent width */
+  text-align: center;
+  flex: 0 1 auto; /* Make items shrink and grow nicely */
+}
+
+.data-list li:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
